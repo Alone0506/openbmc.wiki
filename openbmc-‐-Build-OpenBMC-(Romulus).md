@@ -10,7 +10,7 @@ source openbmc-env
 # bitbake
 bitbake obmc-phosphor-image
 ```
-<img width="762" height="443" alt="image" src="https://github.com/user-attachments/assets/e8d4ce31-f1ee-41e0-b813-413b2cf241b7" />
+![image](https://github.com/user-attachments/assets/e8d4ce31-f1ee-41e0-b813-413b2cf241b7)
 
 ## Troubleshooting
 ### 系統資源不足
