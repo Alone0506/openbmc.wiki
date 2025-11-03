@@ -35,7 +35,7 @@ github的話也差不多:
 build 後 commit 的內容有出現, 代表有抓到
 ![image](https://github.com/user-attachments/assets/1cc7acd2-5c2c-4ca0-8f3e-6ee5403b7c6f)
 
-如果要用本機 source code build 的話, 可以參考: [Building Recipes from Local Sources (externalsrc)](https://github.com/Alone0506/openbmc/wiki/openbmc-%E2%80%90-Using-External-Source)
+如果要用本機 source code build 的話, 可以參考: [Building Recipes from Local Sources (externalsrc)](https://github.com/Alone0506/openbmc/wiki/openbmc-%E2%80%90-Building-Recipes-from-Local-Sources-(externalsrc))
 
 ### Reference
 - [yocto wiki](https://docs.yoctoproject.org/ref-manual/variables.html)
