@@ -3,7 +3,7 @@ Welcome to the openbmc wiki!
 - openbmc
   - [Build OpenBMC (Romulus)](https://github.com/Alone0506/openbmc/wiki/openbmc-%E2%80%90-Build-OpenBMC-(Romulus))
   - [Build QEMU](https://github.com/Alone0506/openbmc/wiki/openbmc-%E2%80%90-Build-QEMU)
-  - [Point SRC_URI to a Private Git Repo (SSH) in BitBake](https://github.com/Alone0506/openbmc/wiki/openbmc-%E2%80%90-Change-SRC_URL-to-private-git-repo)
+  - [Point SRC_URI to a Private Git Repo (SSH) in BitBake](https://github.com/Alone0506/openbmc/wiki/openbmc-%E2%80%90-Point-SRC_URI-to-a-Private-Git-Repo-(SSH)-in-BitBake)
   - [Building Recipes from Local Sources (externalsrc)](https://github.com/Alone0506/openbmc/wiki/openbmc-%E2%80%90-Building-Recipes-from-Local-Sources-(externalsrc))
 
 - vscode
