@@ -60,7 +60,7 @@ BBLAYERS ?= " \
   ##OEROOT##/meta-ted \
   "
 ```
-![image](https://github.com/user-attachments/assets/5acf7872-1bef-4d1d-9057-a4a2c642a3f6)
+![image](https://github.com/user-attachments/assets/494e4e66-ce33-470d-a825-83a5ed107f59)
 
 然後開始 build (要先將 `build` 資料夾刪掉, 重新 build)
 ```bash
