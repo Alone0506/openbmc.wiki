@@ -6,6 +6,7 @@ Welcome to the openbmc wiki!
   - [Point SRC_URI to a Private Git Repo (SSH) in BitBake](https://github.com/Alone0506/openbmc/wiki/openbmc-%E2%80%90-Point-SRC_URI-to-a-Private-Git-Repo-(SSH)-in-BitBake)
   - [Building Recipes from Local Sources (externalsrc)](https://github.com/Alone0506/openbmc/wiki/openbmc-%E2%80%90-Building-Recipes-from-Local-Sources-(externalsrc))
   - [Creating Your Own Layer](https://github.com/Alone0506/openbmc/wiki/openbmc-%E2%80%90-Creating-Your-Own-Layer)
+  - [Add Tools & Utilities](https://github.com/Alone0506/openbmc/wiki/openbmc-%E2%80%90-Add-Tools-&-Utilities)
 
 - vscode
   - [Bitbake Setting](https://github.com/Alone0506/openbmc/wiki/vscode-%E2%80%90-Bitbake-Setting)
