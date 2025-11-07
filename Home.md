@@ -5,6 +5,7 @@ Welcome to the openbmc wiki!
   - [Build QEMU](https://github.com/Alone0506/openbmc/wiki/openbmc-%E2%80%90-Build-QEMU)
   - [Point SRC_URI to a Private Git Repo (SSH) in BitBake](https://github.com/Alone0506/openbmc/wiki/openbmc-%E2%80%90-Point-SRC_URI-to-a-Private-Git-Repo-(SSH)-in-BitBake)
   - [Building Recipes from Local Sources (externalsrc)](https://github.com/Alone0506/openbmc/wiki/openbmc-%E2%80%90-Building-Recipes-from-Local-Sources-(externalsrc))
+  - [Add your layer](https://github.com/Alone0506/openbmc/wiki/openbmc-%E2%80%90-Add-your-layer)
 
 - vscode
   - [Bitbake Setting](https://github.com/Alone0506/openbmc/wiki/vscode-%E2%80%90-Bitbake-Setting)
