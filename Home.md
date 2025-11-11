@@ -10,3 +10,6 @@ Welcome to the openbmc wiki!
 
 - vscode
   - [Bitbake Setting](https://github.com/Alone0506/openbmc/wiki/vscode-%E2%80%90-Bitbake-Setting)
+
+- phosphor-sel-logger
+  - [Enable Service](https://github.com/Alone0506/openbmc/wiki/phosphor%E2%80%90sel%E2%80%90logger-%E2%80%90-Enable-Service)
