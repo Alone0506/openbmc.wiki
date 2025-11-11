@@ -18,9 +18,11 @@ OBMC_IMAGE_EXTRA_INSTALL:append:romulus = " phosphor-sel-logger"
 
 ## Verify
 Disable (Default):
+
 ![image](https://github.com/user-attachments/assets/5e0840bc-149e-484d-bbde-3f66baf50b0f)
 
 Enable:
+
 ![image](https://github.com/user-attachments/assets/d7f28aa2-553a-471b-b6be-038ae73ace07)
 
 ## Reference
