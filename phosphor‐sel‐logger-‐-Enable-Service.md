@@ -26,4 +26,5 @@ Enable:
 ![image](https://github.com/user-attachments/assets/d7f28aa2-553a-471b-b6be-038ae73ace07)
 
 ## Reference
-https://www.cnblogs.com/zl-yang/p/18243892
+- https://www.cnblogs.com/zl-yang/p/18243892
+- [參數描述(log-threshold, send-to-logger...)](https://github.com/openbmc/phosphor-sel-logger/blob/master/meson.options)
