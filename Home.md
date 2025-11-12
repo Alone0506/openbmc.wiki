@@ -7,6 +7,7 @@ Welcome to the openbmc wiki!
   - [Building Recipes from Local Sources (externalsrc)](https://github.com/Alone0506/openbmc/wiki/openbmc-%E2%80%90-Building-Recipes-from-Local-Sources-(externalsrc))
   - [Creating Your Own Layer](https://github.com/Alone0506/openbmc/wiki/openbmc-%E2%80%90-Creating-Your-Own-Layer)
   - [Add Tools & Utilities](https://github.com/Alone0506/openbmc/wiki/openbmc-%E2%80%90-Add-Tools-&-Utilities)
+  - [Development with Git Submodules](https://github.com/Alone0506/openbmc/wiki/openbmc-%E2%80%90-Development-with-Git-Submodules)
 
 - vscode
   - [Bitbake Setting](https://github.com/Alone0506/openbmc/wiki/vscode-%E2%80%90-Bitbake-Setting)
