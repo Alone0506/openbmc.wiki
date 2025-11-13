@@ -77,6 +77,8 @@ git commit --amend
 
 ## Note
 還是不太了解怎麼設定 `Subject` 跟 `COMMIT_EDITMSG` 內容, 目前先把兩個都設定成 subject, 再去網頁 edit `COMMIT_EDITMSG`.
+*p.s.: 設定 `COMMIT_EDITMSG` 好像是 `git commit --amend`, 但怎麼設定 subject? 不知道 :(
+
 這次提交的 change: https://gerrit.openbmc.org/c/openbmc/phosphor-sel-logger/+/85206.
 
 ## Reference
