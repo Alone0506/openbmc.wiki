@@ -12,5 +12,8 @@ Welcome to the openbmc wiki!
 - vscode
   - [Bitbake Setting](https://github.com/Alone0506/openbmc/wiki/vscode-%E2%80%90-Bitbake-Setting)
 
+- gerrit
+  - [Submit Code to Gerrit](https://github.com/Alone0506/openbmc/wiki/gerrit-%E2%80%90-Submit-Code-to-Gerrit)
+
 - phosphor-sel-logger
   - [Enable Service](https://github.com/Alone0506/openbmc/wiki/phosphor%E2%80%90sel%E2%80%90logger-%E2%80%90-Enable-Service)
