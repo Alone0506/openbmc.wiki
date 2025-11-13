@@ -19,8 +19,7 @@ PS C:\Users\wii03\Desktop> ssh -p 29418 Alone0506@gerrit.openbmc.org
 Connection to gerrit.openbmc.org closed.
 ```
 
-2. 設定 email address
-前往 https://gerrit.openbmc.org/settings/#EmailAddresses
+2. 設定 email address: https://gerrit.openbmc.org/settings/#EmailAddresses
 
 ## Submit 流程
 ```bash
@@ -39,18 +38,18 @@ git commit -s
 ```
 ![image](https://github.com/user-attachments/assets/a7b0b8cd-a019-4ae5-a992-3fbb23100e50)
 
-# edit COMMIT_EDITMSG file
+### Edit COMMIT_EDITMSG
 
 ![image](https://github.com/user-attachments/assets/db5ea641-5607-4fa9-a902-1ecb61ab78e3)
 
-# close COMMIT_EDITMSG file
+### Close COMMIT_EDITMSG
 
 ![image](https://github.com/user-attachments/assets/c3c26235-701a-4b00-ba51-fa1b9feca6ea)
 
 ```bash
 # git push
 # HEAD 表示你目前的 commit.
-# refs/for/master 表示提交一個「review 請求」到 master 分支, Gerrit 不會直接合併, 而是創建一個 Change 供程式碼審核使用.
+# refs/for/master 表示提交一個「review 請求」到 master 分支, Gerrit 不會直接合併, 而是創建一個 Change 供 code review 使用.
 git push origin HEAD:refs/for/master
 ```
 
