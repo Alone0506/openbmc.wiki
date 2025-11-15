@@ -83,10 +83,33 @@ See "man sudo_root" for details.
 ted@TedLaptop:/mnt/c/WINDOWS/system32$
 ```
 
+## Unistall Ubuntu24.04
+```bash
+wsl --unregister Ubuntu-24.04
+```
+```bash
+C:\Windows\System32>wsl --unregister Ubuntu-24.04
+取消註冊中。
+操作順利完成。
+
+
+C:\Windows\System32>wsl -l -v
+Windows 子系統 Linux 版 沒有已安裝的發佈。
+您可以使用下列指示安裝發佈以解決此問題：
+
+使用 『wsl.exe --list --online' 列出可用的發佈
+和 『wsl.exe --install <Distro>』 來安裝。
+```
+
 ## 整理
+### Install
 ```bash
 wsl --install
 wsl --install Ubuntu-24.04
+```
+### Unistall
+```bash
+wsl --unregister Ubuntu-24.04
 ```
 
 ## Reference
