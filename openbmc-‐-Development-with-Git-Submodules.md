@@ -18,13 +18,9 @@ git push
 
 ## Clone repo.
 ```bash
-git clone https://github.com/Alone0506/openbmc.git --recurse-submodules
-```
-or
-```bash
 git clone https://github.com/Alone0506/openbmc.git
 cd openbmc
-git submodule update --init --recursive
+git submodule update --init
 ```
 
 ## Reference
