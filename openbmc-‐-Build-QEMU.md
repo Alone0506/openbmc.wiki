@@ -5,6 +5,7 @@ https://wiki.qemu.org/Hosts/Linux
 
 ###
 ```bash
+sudo apt-get update
 # 照著 Reference 的內容安裝
 sudo apt-get install git libglib2.0-dev libfdt-dev libpixman-1-dev zlib1g-dev ninja-build
 
