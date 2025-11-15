@@ -2,6 +2,7 @@
 Install Ubuntu 24.04 on Windows using WSL
 
 ## Install WSL
+Open cmd with admin rights.
 ```bash
 wsl --install
 ```
