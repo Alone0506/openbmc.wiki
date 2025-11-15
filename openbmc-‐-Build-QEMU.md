@@ -5,8 +5,6 @@ https://wiki.qemu.org/Hosts/Linux
 
 ###
 ```bash
-git clone https://github.com/qemu/qemu.git
-
 # 照著 Reference 的內容安裝
 sudo apt-get install git libglib2.0-dev libfdt-dev libpixman-1-dev zlib1g-dev ninja-build
 
@@ -25,6 +23,7 @@ sudo apt-get install libnfs-dev libiscsi-dev
 ```
 安裝
 ```
+git clone https://github.com/qemu/qemu.git
 cd qemu
 # 切換到 openbmc 的 qemu 版本(10.0.0)
 git checkout tags/v10.0.0
