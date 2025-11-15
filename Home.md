@@ -1,5 +1,9 @@
 Welcome to the openbmc wiki!
 
+- wsl
+  - [Install Ubuntu24.04](https://github.com/Alone0506/openbmc/wiki/wsl-%E2%80%90-Install-Ubuntu24.04)
+  - [Move wsl2 distribution to another drive](https://github.com/Alone0506/openbmc/wiki/wsl-%E2%80%90-Move-wsl2-distribution-to-another-drive)
+
 - openbmc
   - [Build OpenBMC (Romulus)](https://github.com/Alone0506/openbmc/wiki/openbmc-%E2%80%90-Build-OpenBMC-(Romulus))
   - [Build QEMU](https://github.com/Alone0506/openbmc/wiki/openbmc-%E2%80%90-Build-QEMU)
