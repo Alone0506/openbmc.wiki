@@ -20,7 +20,13 @@ sudo apt-get install libvde-dev libvdeplug-dev libvte-2.91-dev libxen-dev liblzo
 sudo apt-get install valgrind xfslibs-dev
 
 # 照著 Reference 的內容安裝
-sudo apt-get install libnfs-dev libiscsi-dev 
+sudo apt-get install libnfs-dev libiscsi-dev
+
+# Reference 沒提到但可能少的 library
+sudo apt install build-essential
+sudo apt install python3-venv python3-pip python3-setuptools
+sudo apt install flex bison
+sudo apt install python3-sphinx python3-sphinx-rtd-theme
 ```
 安裝
 ```
