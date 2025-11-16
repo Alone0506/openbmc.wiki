@@ -32,8 +32,8 @@ cd openbmc
 (download submodule source code)(可選) git submodule update --init
 
 ## setting env. parameter
-export TEMPLATECONF=meta-ted/conf/templates/default/
-source openbmc-env
+- export TEMPLATECONF=meta-ted/conf/templates/default/
+- source openbmc-env
 
 ## bitbake
 time bitbake obmc-phosphor-image
