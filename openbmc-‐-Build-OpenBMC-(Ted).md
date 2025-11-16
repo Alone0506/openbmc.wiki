@@ -32,7 +32,7 @@ en_US.utf8
 ```bash
 git clone https://github.com/Alone0506/openbmc.git
 cd openbmc
-(download submodule source code)(可選) git submodule update --init
+(download submodule source code) git submodule update --init
 ```
 
 ## setting env. parameter
