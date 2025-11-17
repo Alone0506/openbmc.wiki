@@ -5,8 +5,9 @@ Welcome to the openbmc wiki!
   - [Move wsl2 distribution to another drive](https://github.com/Alone0506/openbmc/wiki/wsl-%E2%80%90-Move-wsl2-distribution-to-another-drive)
 
 - openbmc
-  - [Build OpenBMC (Romulus)](https://github.com/Alone0506/openbmc/wiki/openbmc-%E2%80%90-Build-OpenBMC-(Romulus))
   - [Build QEMU](https://github.com/Alone0506/openbmc/wiki/openbmc-%E2%80%90-Build-QEMU)
+  - [Build OpenBMC (Ted)](https://github.com/Alone0506/openbmc/wiki/openbmc-%E2%80%90-Build-OpenBMC-(Ted))
+  - [Build OpenBMC (Romulus)](https://github.com/Alone0506/openbmc/wiki/openbmc-%E2%80%90-Build-OpenBMC-(Romulus))
   - [Point SRC_URI to a Private Git Repo (SSH) in BitBake](https://github.com/Alone0506/openbmc/wiki/openbmc-%E2%80%90-Point-SRC_URI-to-a-Private-Git-Repo-(SSH)-in-BitBake)
   - [Building Recipes from Local Sources (externalsrc)](https://github.com/Alone0506/openbmc/wiki/openbmc-%E2%80%90-Building-Recipes-from-Local-Sources-(externalsrc))
   - [Creating Your Own Layer](https://github.com/Alone0506/openbmc/wiki/openbmc-%E2%80%90-Creating-Your-Own-Layer)
