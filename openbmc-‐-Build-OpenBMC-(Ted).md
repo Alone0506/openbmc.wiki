@@ -27,6 +27,9 @@ source openbmc-env
 ```bash
 time bitbake obmc-phosphor-image
 ```
+成功
+
+![image](https://github.com/user-attachments/assets/0ab63178-e67a-4f2f-a055-7ca3a2c85df9)
 
 ## 🔧Troubleshooting
 ### 1. 系統資源不足
