@@ -10,24 +10,6 @@ build meta-ted
 sudo apt install chrpath cpio diffstat lz4 zstd
 ```
 
-## 切換語言
-如果原本的語言不是en的話, 可能會報錯.
-```bash
-sudo locale-gen en_US.UTF-8
-sudo update-locale
-locale -a | grep en_US
-```
-```bash
-ted@TedLaptop:~/openbmc$ sudo locale-gen en_US.UTF-8
-[sudo] password for ted: 
-Generating locales (this might take a while)...
-  en_US.UTF-8... done
-Generation complete.
-ted@TedLaptop:~/openbmc$ sudo update-locale
-ted@TedLaptop:~/openbmc$ locale -a | grep en_US
-en_US.utf8
-```
-
 ## git clone
 ```bash
 git clone https://github.com/Alone0506/openbmc.git
@@ -45,8 +27,8 @@ source openbmc-env
 time bitbake obmc-phosphor-image
 
 ## Troubleshooting
-### 系統資源不足
-如果資源不足的話在 `build/conf/local.conf` 中加上
+### 1. 系統資源不足
+如果資源不足(通常是跑到一半當機)的話在 `build/conf/local.conf` 中加上
 ```
 BB_NUMBER_THREADS = '8'
 PARALLEL_MAKE = '-j 8'
@@ -90,4 +72,22 @@ PARALLEL_MAKE = '-j 8'
 bitbake -c cleanall obmc-phosphor-image
 # 重新 build
 bitbake obmc-phosphor-image
+```
+
+## 切換語言
+如果原本的語言不是en的話, 可能會報錯.
+```bash
+sudo locale-gen en_US.UTF-8
+sudo update-locale
+locale -a | grep en_US
+```
+```bash
+ted@TedLaptop:~/openbmc$ sudo locale-gen en_US.UTF-8
+[sudo] password for ted: 
+Generating locales (this might take a while)...
+  en_US.UTF-8... done
+Generation complete.
+ted@TedLaptop:~/openbmc$ sudo update-locale
+ted@TedLaptop:~/openbmc$ locale -a | grep en_US
+en_US.utf8
 ```
