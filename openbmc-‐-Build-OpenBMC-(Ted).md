@@ -1,32 +1,34 @@
 ## Summary
 build meta-ted
 
-## Install qemu
+## 1. Install qemu
 因為 Openbmc 中需要安裝 qemu, 先編譯一次 qemu 確認 library 沒少.
 [openbmc ‐ Build QEMU](https://github.com/Alone0506/openbmc/wiki/openbmc-%E2%80%90-Build-QEMU)
 
-## Install run bitbake所需的library
+## 2. Install run bitbake所需的library
 ```bash
 sudo apt install chrpath cpio diffstat lz4 zstd
 ```
 
-## git clone
+## 3. git clone
 ```bash
 git clone https://github.com/Alone0506/openbmc.git
 cd openbmc
 (download submodule source code) git submodule update --init
 ```
 
-## setting env. parameter
+## 4. Setting env. parameter
 ```bash
 export TEMPLATECONF=meta-ted/conf/templates/default/
 source openbmc-env
 ```
 
-## bitbake
+## 5. bitbake
+```bash
 time bitbake obmc-phosphor-image
+```
 
-## Troubleshooting
+## 🔧Troubleshooting
 ### 1. 系統資源不足
 如果資源不足(通常是跑到一半當機)的話在 `build/conf/local.conf` 中加上
 ```
@@ -64,9 +66,9 @@ PARALLEL_MAKE = '-j 8'
 ```
 *Note: 不管 build 任何系統, 不限制最大任務與執行緒數, memory 最高吃到 60G 左右.*
 
-### Build Error
-- 如果是 build qemu error 的話, 額外編譯一次 qemu 後再試看看, build qemu 可以參考: [Build QEMU](OpenBMC/Build-QEMU)
-- 如果是 do_fetch error 的話, 有可能是網路不穩造成抓 source code 連線超時, 假設 recipe 名為 `obmc-phosphor-image` 執行
+### Build Error 排除
+- qemu build error: 編譯一次 qemu 後再試看看, build qemu 可以參考: [Build QEMU](OpenBMC/Build-QEMU)
+- do_fetch error: 有可能是網路不穩造成抓 source code 時連線超時, 假設 recipe 名為 `obmc-phosphor-image` 執行
 ```bash
 # 清除
 bitbake -c cleanall obmc-phosphor-image
@@ -74,8 +76,8 @@ bitbake -c cleanall obmc-phosphor-image
 bitbake obmc-phosphor-image
 ```
 
-## 切換語言
-如果原本的語言不是en的話, 可能會報錯.
+## 語言問題：需使用英文語系
+若語系不是 en, bitbake 可能報錯:
 ```bash
 sudo locale-gen en_US.UTF-8
 sudo update-locale
