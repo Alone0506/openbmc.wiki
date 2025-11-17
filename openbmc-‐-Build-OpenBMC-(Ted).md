@@ -76,7 +76,7 @@ bitbake -c cleanall obmc-phosphor-image
 bitbake obmc-phosphor-image
 ```
 
-## 語言問題：需使用英文語系
+### 語言問題：需使用英文語系
 若語系不是 en, bitbake 可能報錯:
 ```bash
 sudo locale-gen en_US.UTF-8
