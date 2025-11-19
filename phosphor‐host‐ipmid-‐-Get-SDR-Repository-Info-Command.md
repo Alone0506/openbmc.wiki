@@ -17,7 +17,7 @@ root@evb-ast2600:~# ipmitool raw 0x0A 0x20
  51 4c 00 ff ff 00 00 00 00 00 00 00 00 00
 ```
 根據 IPMI v2.0 `Table 33-3, Get SDR Repository Info Command`
-![image](https://github.com/user-attachments/assets/dc83c0a1-4a55-4f55-9d7a-8024330c87f)
+![image](https://github.com/user-attachments/assets/f93271dc-29c1-4185-9412-ad7cc61174f0)
 
 Note:
 - byte 2: SDR Version, 固定為 `51h`, 代表版本是 `1.5`
