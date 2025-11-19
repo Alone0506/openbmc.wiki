@@ -22,3 +22,7 @@ Welcome to the openbmc wiki!
 
 - phosphor-sel-logger
   - [Enable Service](https://github.com/Alone0506/openbmc/wiki/phosphor%E2%80%90sel%E2%80%90logger-%E2%80%90-Enable-Service)
+
+- phosphor‐host‐ipmid
+  - [Get SDR Repository Info Command](https://github.com/Alone0506/openbmc/wiki/phosphor%E2%80%90host%E2%80%90ipmid-%E2%80%90-Get-SDR-Repository-Info-Command)
+  - [Reserve SDR Repository Command](https://github.com/Alone0506/openbmc/wiki/phosphor%E2%80%90host%E2%80%90ipmid-%E2%80%90-Reserve-SDR-Repository-Command)
