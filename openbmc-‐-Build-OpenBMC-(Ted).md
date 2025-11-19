@@ -14,7 +14,7 @@ sudo apt install chrpath cpio diffstat lz4 zstd
 ```bash
 git clone https://github.com/Alone0506/openbmc.git
 cd openbmc
-(download submodule source code) git submodule update --init
+(download & checkout submodule source code) git submodule update --init
 ```
 
 ## 4. Setting env. parameter
