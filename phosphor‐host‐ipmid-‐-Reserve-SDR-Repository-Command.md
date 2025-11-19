@@ -4,7 +4,7 @@
 root@evb-ast2600:~# ipmitool raw 0x04 0x022
  01 00
 ```
-根據 IPMI v2.0 `Table 33-5, Reserve SDR Repository Command`
+根據 [IPMI v2.0](https://www.intel.la/content/dam/www/public/us/en/documents/specification-updates/ipmi-intelligent-platform-mgt-interface-spec-2nd-gen-v2-0-spec-update.pdf) `Table 33-5, Reserve SDR Repository Command`
 ![image](https://github.com/user-attachments/assets/f861d402-c1ba-485d-b576-614ebf9eaae8)
 
 Note:
