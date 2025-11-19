@@ -36,3 +36,5 @@ ipmi::RspType<uint16_t> ipmiSensorReserveSdr()
 }
 ```
 就返回 `1` 而已
+
+- [SDR常用命令和ipmitool sdr elist command](https://blog.csdn.net/m0_52755059/article/details/142028326)
