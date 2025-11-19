@@ -20,7 +20,7 @@ root@evb-ast2600:~# ipmitool raw 0x0A 0x20
 ![image](https://github.com/user-attachments/assets/f93271dc-29c1-4185-9412-ad7cc61174f0)
 
 Note:
-- byte 2: SDR Version, 固定為 `51h`, 代表版本是 `1.5`
+- byte 2: SDR Version, 固定為 `51h`, Based on IPMI Spec v2.0 rev 1.1
 - byte 3:4: 有幾筆 sdr 資料, `4c 00` 代表有 `0x4c (76)` 個
 - byte 7:10: 最新添加的時間, `00 00 00 00` 代表 `NA`
 - byte 11:14: 最新移除的時間 `00 00 00 00` 代表 `NA`
