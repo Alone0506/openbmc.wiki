@@ -1,5 +1,4 @@
-## 0x04 0x022: Reserve SDR Repository
-### Command 解析
+## Command 解析
 ```bash
 root@evb-ast2600:~# ipmitool raw 0x04 0x022
  01 00
@@ -10,7 +9,7 @@ root@evb-ast2600:~# ipmitool raw 0x04 0x022
 Note:
 - byte 2:3: Reservation ID, 固定為 `1`.
 
-### Source Code 解析
+## Source Code 解析
 Command register: [storagehandler.cpp#L919](../meta-ted/recipes-phosphor/ipmi/phosphor-host-ipmid/storagehandler.cpp#L919)
 ```cpp
 // <Get Repository Info>
