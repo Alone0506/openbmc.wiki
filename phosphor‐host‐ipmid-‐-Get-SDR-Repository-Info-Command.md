@@ -69,4 +69,4 @@ ted@TedPC:/media/g2/openbmc$ find ./build -name "sensor-gen.cpp"
 - entityRecords:
 
 ## Reference
-[SDR常用命令和ipmitool sdr elist command](https://blog.csdn.net/m0_52755059/article/details/142028326)
+- [SDR常用命令和ipmitool sdr elist command](https://blog.csdn.net/m0_52755059/article/details/142028326)
