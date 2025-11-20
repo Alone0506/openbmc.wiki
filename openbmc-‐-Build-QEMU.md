@@ -38,7 +38,7 @@ git checkout tags/v10.0.0
 # build, 中間提示缺甚麼就裝甚麼
 mkdir build
 cd build
-../configure
+../configure --enable-slirp --target-list=arm-softmmu
 make
 ```
 ![image](https://github.com/user-attachments/assets/17146480-c9c3-471c-ac2a-77dc55390b8c)
