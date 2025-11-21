@@ -83,3 +83,4 @@ git commit --amend
 
 ## Reference
 [Gerrit工作流程及使用手册](https://lipeng1667.github.io/2017/01/18/gerrit-guide/)
+[Contributing to OpenBMC (寫得很詳細)](https://github.com/openbmc/docs/blob/master/CONTRIBUTING.md)
