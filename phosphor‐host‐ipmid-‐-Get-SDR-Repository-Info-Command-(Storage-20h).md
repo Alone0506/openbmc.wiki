@@ -63,10 +63,10 @@ ted@TedPC:/media/g2/openbmc$ find ./build -name "sensor-gen.cpp"
 ./build/tmp/work/armv7ahf-vfpv4d16-openbmc-linux-gnueabi/phosphor-ipmi-host/1.0+git/build/scripts/sensor-gen.cpp
 ...
 ```
-`sensor-gen.cpp` 有全部的 sensor 定義.
+`sensor-gen.cpp` 有全部的 sensor 定義. 或直接看 [phosphor‐host‐ipmid ‐ Add SDR (external sensor)](https://github.com/Alone0506/openbmc/wiki/phosphor%E2%80%90host%E2%80%90ipmid-%E2%80%90-Add-SDR-(external-sensor)#phosphor-host-ipmidmesonbuild) 內有 `sensor-gen.cpp` 的實際例子.
 
-- frus:
-- entityRecords:
+- frus: TODO
+- entityRecords: 不知道 ╮(╯_╰)╭
 
 ## Reference
 - [SDR常用命令和ipmitool sdr elist command](https://blog.csdn.net/m0_52755059/article/details/142028326)
