@@ -15,6 +15,9 @@ Welcome to the openbmc wiki!
   - [Add Tools & Utilities](https://github.com/Alone0506/openbmc/wiki/openbmc-%E2%80%90-Add-Tools-&-Utilities)
   - [Development with Git Submodules](https://github.com/Alone0506/openbmc/wiki/openbmc-%E2%80%90-Development-with-Git-Submodules)
 
+- devtool
+  - [Creat patch](https://github.com/Alone0506/openbmc/wiki/devtool-%E2%80%90-Creat-patch)
+
 - vscode
   - [Bitbake Setting](https://github.com/Alone0506/openbmc/wiki/vscode-%E2%80%90-Bitbake-Setting)
 
@@ -27,6 +30,7 @@ Welcome to the openbmc wiki!
 - phosphor‐host‐ipmid
   - [Get SDR Repository Info Command (Storage 20h)](https://github.com/Alone0506/openbmc/wiki/phosphor%E2%80%90host%E2%80%90ipmid-%E2%80%90-Get-SDR-Repository-Info-Command-(Storage-20h))
   - [Reserve SDR Repository Command (Storage 22h)](https://github.com/Alone0506/openbmc/wiki/phosphor%E2%80%90host%E2%80%90ipmid-%E2%80%90-Reserve-SDR-Repository-Command-(Storage-22h))
+  - [Get SDR Command (Storage 23h)](https://github.com/Alone0506/openbmc/wiki/phosphor%E2%80%90host%E2%80%90ipmid-%E2%80%90-Get-SDR-Command-(Storage-23h))
 
 - entity-manager
   - [Add External Sersor](https://github.com/Alone0506/openbmc/wiki/entity%E2%80%90manager-%E2%80%90-Add-External-Sersor)
