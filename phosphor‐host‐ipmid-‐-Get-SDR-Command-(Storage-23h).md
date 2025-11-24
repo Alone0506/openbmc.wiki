@@ -54,6 +54,7 @@ ipmi::sensor::sensors 來自 [sensor_gen.py](meta-ted/recipes-phosphor/ipmi/phos
   - 511 ~: Entity Association record
 
 *Note*
+
 [meta-ted/recipes-phosphor/ipmi/phosphor-host-ipmid/sensorhandler.cpp#L31](meta-ted/recipes-phosphor/ipmi/phosphor-host-ipmid/sensorhandler.cpp#L31)
 ```cpp
 namespace ipmi
