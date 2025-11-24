@@ -29,7 +29,7 @@ Welcome to the openbmc wiki!
 
 - phosphor‐host‐ipmid
   - [Add SDR (external sensor)](https://github.com/Alone0506/openbmc/wiki/phosphor%E2%80%90host%E2%80%90ipmid-%E2%80%90-Add-SDR-(external-sensor))
-  - [Get SDR Repository Info Command (Storage 20h)](https://github.com/Alone0506/openbmc/wiki/phosphor%E2%80%90host%E2%80%90ipmid-%E2%80%90-Get-SDR-Repository-Info-Command-(Storage-20h))
+  - [Get SDR Repository Info Command (Storage 20h)(ing...)](https://github.com/Alone0506/openbmc/wiki/phosphor%E2%80%90host%E2%80%90ipmid-%E2%80%90-Get-SDR-Repository-Info-Command-(Storage-20h))
   - [Reserve SDR Repository Command (Storage 22h)](https://github.com/Alone0506/openbmc/wiki/phosphor%E2%80%90host%E2%80%90ipmid-%E2%80%90-Reserve-SDR-Repository-Command-(Storage-22h))
   - [Get SDR Command (Storage 23h)](https://github.com/Alone0506/openbmc/wiki/phosphor%E2%80%90host%E2%80%90ipmid-%E2%80%90-Get-SDR-Command-(Storage-23h))
 
