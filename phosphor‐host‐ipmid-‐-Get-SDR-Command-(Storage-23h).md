@@ -53,6 +53,7 @@ ipmi::sensor::sensors 來自 [sensor_gen.py](meta-ted/recipes-phosphor/ipmi/phos
   - 256 ~ 511: FRU record
   - 511 ~: Entity Association record
 
+---
 *Note*
 
 [meta-ted/recipes-phosphor/ipmi/phosphor-host-ipmid/sensorhandler.cpp#L31](meta-ted/recipes-phosphor/ipmi/phosphor-host-ipmid/sensorhandler.cpp#L31)
@@ -105,8 +106,9 @@ struct Info
     DbusInterfaceMap propertyInterfaces;
 };
 ```
+---
 
-- return `nextRecordId` & `sdrCacheMap[sensorId]`
+最後 return `nextRecordId` & `sdrCacheMap[sensorId]`
 
 ## Reference
 - [SDR常用命令和ipmitool sdr elist command](https://blog.csdn.net/m0_52755059/article/details/142028326)
