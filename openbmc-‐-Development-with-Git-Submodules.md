@@ -23,6 +23,12 @@ cd openbmc
 git submodule update --init
 ```
 
+## Note
+把每個 submodule 更新到它們對應的 repo 的最新 commit
+```bash
+git submodule update --remote --merge
+```
+
 ## Reference
 - [Git 進階應用 Submodule 與 Subtree，使用它們來拆分專案](https://blog.puckwang.com/posts/2020/git-submodule-vs-subtree/)
 
