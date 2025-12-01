@@ -20,6 +20,7 @@ Welcome to the openbmc wiki!
 
 - vscode
   - [Bitbake Setting](https://github.com/Alone0506/openbmc/wiki/vscode-%E2%80%90-Bitbake-Setting)
+  - [.clang‐format & .clang‐tidy](https://github.com/Alone0506/openbmc/wiki/vscode-%E2%80%90-.clang%E2%80%90format-&-.clang%E2%80%90tidy)
 
 - gerrit
   - [Submit Code to Gerrit](https://github.com/Alone0506/openbmc/wiki/gerrit-%E2%80%90-Submit-Code-to-Gerrit)
