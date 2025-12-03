@@ -1,7 +1,7 @@
 ## Summary
 使用 summit code to Gerrit.
 
-❗❗使用 Gerrit 前, 先去向 lfprojects.org 提交 Individual CLA, 他們把你加入開發群組之後才會觸發 OpenBmc CI, 大約一個星期後可以收到回覆.
+❗❗使用 Gerrit 前, 先去向 lfprojects.org 提交 Individual CLA, 他們把你加入開發群組之後才會觸發 OpenBmc CI, 大約一個星期後可以收到回覆. 詳細流程見 [docs/CONTRIBUTING.md](https://github.com/openbmc/docs/blob/master/CONTRIBUTING.md#formatting-commit-messages)
 
 ## 環境設定
 1. 設定ssh金鑰(官網)
