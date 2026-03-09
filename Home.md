@@ -15,9 +15,6 @@ Welcome to the openbmc wiki!
   - [Add Tools & Utilities](https://github.com/Alone0506/openbmc/wiki/openbmc-%E2%80%90-Add-Tools-&-Utilities)
   - [Development with Git Submodules](https://github.com/Alone0506/openbmc/wiki/openbmc-%E2%80%90-Development-with-Git-Submodules)
 
-- devtool
-  - [Creat patch](https://github.com/Alone0506/openbmc/wiki/devtool-%E2%80%90-Creat-patch)
-
 - vscode
   - [Bitbake Setting](https://github.com/Alone0506/openbmc/wiki/vscode-%E2%80%90-Bitbake-Setting)
   - [.clang‐format & .clang‐tidy](https://github.com/Alone0506/openbmc/wiki/vscode-%E2%80%90-.clang%E2%80%90format-&-.clang%E2%80%90tidy)
