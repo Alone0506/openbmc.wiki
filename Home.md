@@ -37,5 +37,8 @@ Welcome to the openbmc wiki!
 - phosphor-dbus-interfaces
   - [Analyze the relationship between phosphor‐dbus‐interface and D‐Bus](https://github.com/Alone0506/openbmc/wiki/Analyze-the-relationship-between-phosphor%E2%80%90dbus%E2%80%90interface-and-D%E2%80%90Bus)
 
+- bmcweb
+  - [Sensors](https://github.com/Alone0506/openbmc/wiki/Sensors)
+
 - Dbus
   - [Associations (關聯)](https://github.com/Alone0506/openbmc/wiki/Associations-(%E9%97%9C%E8%81%AF))
