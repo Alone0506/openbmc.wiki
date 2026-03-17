@@ -144,17 +144,4 @@ xyz.openbmc_project.Association.Definitions
 
 2. `bmcweb servcie` get all sensors
 
-如果sensor在建立的時候有建立類似的 Associations:
-
-```bash
-"Associations": [
-    [
-        "chassis",
-        "all_sensors",
-        "/xyz/openbmc_project/inventory/system/board/Ted_Board"
-    ]
-]
-```
-(Ref.: [ted_sensor_config.json](https://github.com/Alone0506/phosphor-ted-sensor/blob/main/ted_sensor_config.json))
-
-則在 `/xyz/openbmc_project/inventory/system/board/Ted_Board` 中會包含 `all_sensors` 屬性, bmcweb 就是透過這個 `all_sensors` 反向取得 sensor path (), 之後會針對取得的 sensor path 發出 Dbus 訊息取得 value 與其他資訊, 然後顯示在 web ui 上.
+https://github.com/Alone0506/openbmc/wiki/Sensors
