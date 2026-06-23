@@ -1,40 +1,59 @@
 當呼叫 ipmitool sdr elist 時, ipmitool 會呼叫各種 ipmitool raw command 來取得 sdr information, 順序如下:
 
-1. Spec: 33.9 Get SDR Repository Info
+## 1. Spec: 33.9 Get SDR Repository Info
 
 - IPMI NetFn: Storage (0x0A)
 - IPMI CMD: cmdGetSdrRepositoryInfo (0x20)
 - Code: [ipmiGetRepositoryInfo](../meta-ted/recipes-phosphor/ipmi/phosphor-host-ipmid/storagehandler.cpp#L914)
 
-2. Spec: 33.11 Reserve SDR Repository Command
+[IPMI spec V2.0 Page.465](https://www.intel.com.tw/content/dam/www/public/us/en/documents/product-briefs/ipmi-second-gen-interface-spec-v2-rev1-1.pdf#page=465)  
+<img width="792" height="558" alt="image" src="https://github.com/user-attachments/assets/2eafc69b-455f-4cd3-b099-c9fe6df7a298" />
+
+## 2. Spec: 33.11 Reserve SDR Repository Command
 
 - IPMI NetFn: Storage (0x0A)
 - IPMI CMD: cmdReserveSdrRepository (0x22)
 - Code: [ipmiSensorReserveSdr](../meta-ted/recipes-phosphor/ipmi/phosphor-host-ipmid/sensorhandler.cpp#L1631)
 
-3. Spec: 33.12 Get SDR Command
+[IPMI spec V2.0 Page.465](https://www.intel.com.tw/content/dam/www/public/us/en/documents/product-briefs/ipmi-second-gen-interface-spec-v2-rev1-1.pdf#page=467)  
+<img width="787" height="163" alt="image" src="https://github.com/user-attachments/assets/8de2fc71-4fc3-4307-97ff-b29f1b0078fe" />
+
+## 3. Spec: 33.12 Get SDR Command
 
 - IPMI NetFn: Storage (0x0A)
 - IPMI CMD: cmdGetSdr (0x23)
 - Code: [ipmiSensorGetSdr](../meta-ted/recipes-phosphor/ipmi/phosphor-host-ipmid/sensorhandler.cpp#L1651)
 
-4. Spec: 35.14 Get Sensor Reading Command
+[IPMI spec V2.0 Page.465](https://www.intel.com.tw/content/dam/www/public/us/en/documents/product-briefs/ipmi-second-gen-interface-spec-v2-rev1-1.pdf#page=468)  
+<img width="800" height="350" alt="image" src="https://github.com/user-attachments/assets/64ac0561-4e1b-4bfb-a398-ab6e9cda4dd1" />
+
+## 4. Spec: 35.14 Get Sensor Reading Command
 
 - IPMI NetFn: Sensor (0x04)
 - IPMI CMD: cmdGetSensorReading (0x2D)
 - Code: [ipmiSensorGetSensorReading](../meta-ted/recipes-phosphor/ipmi/phosphor-host-ipmid/sensorhandler.cpp#L1626)
 
-5. Spec: 35.13 Get Sensor Event Status Command
+[IPMI spec V2.0 Page.465](https://www.intel.com.tw/content/dam/www/public/us/en/documents/product-briefs/ipmi-second-gen-interface-spec-v2-rev1-1.pdf#page=493)  
+<img width="492" height="706" alt="image" src="https://github.com/user-attachments/assets/93e6fcb6-bd59-44e8-8a7c-87ccf1eb5fd0" />
+
+## 5. Spec: 35.13 Get Sensor Event Status Command
 
 - IPMI NetFn: Sensor (0x04)
 - IPMI CMD: cmdGetSensorEventStatus (0x2b)
 - Code: None (目前沒有實作)
 
-6. Spec: 35.11 Get Sensor Event Enable Command
+[IPMI spec V2.0 Page.465](https://www.intel.com.tw/content/dam/www/public/us/en/documents/product-briefs/ipmi-second-gen-interface-spec-v2-rev1-1.pdf#page=489)  
+<img width="921" height="485" alt="image" src="https://github.com/user-attachments/assets/3c34c379-0584-44d5-b3da-4ed3e0480092" />
+
+## 6. Spec: 35.11 Get Sensor Event Enable Command
 
 - IPMI NetFn: Sensor (0x04)
 - IPMI CMD: cmdGetSensorEventEnable (0x29)
 - Code: [ipmiSenGetSensorEventEnable](../meta-ted/recipes-phosphor/ipmi/phosphor-host-ipmid/sensorhandler.cpp#L1656)
+
+[IPMI spec V2.0 Page.465](https://www.intel.com.tw/content/dam/www/public/us/en/documents/product-briefs/ipmi-second-gen-interface-spec-v2-rev1-1.pdf#page=486)  
+<img width="490" height="690" alt="image" src="https://github.com/user-attachments/assets/f00a6db4-f4fd-47d9-966b-7e60ea8c5d2a" />  
+<img width="619" height="619" alt="image" src="https://github.com/user-attachments/assets/2001c655-b9a6-4f79-ad0c-f56bfeef6fd9" />
 
 ## 分析 ipmitool sdr elist -vvv
 
