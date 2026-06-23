@@ -1,5 +1,3 @@
-# ipmitool sdr elist analysis
-
 當呼叫 ipmitool sdr elist 時, ipmitool 會呼叫各種 ipmitool raw command 來取得 sdr information, 順序如下:
 
 1. Spec: 33.9 Get SDR Repository Info
