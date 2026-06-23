@@ -33,6 +33,7 @@ Welcome to the openbmc wiki!
 
 - phosphor-dbus-interfaces
   - [Analyze the relationship between phosphor‐dbus‐interface and D‐Bus](https://github.com/Alone0506/openbmc/wiki/Analyze-the-relationship-between-phosphor%E2%80%90dbus%E2%80%90interface-and-D%E2%80%90Bus)
+  - [ipmitool sdr analysis](https://github.com/Alone0506/openbmc/wiki/ipmitool-sdr-analysis)
 
 - bmcweb
   - [Sensors](https://github.com/Alone0506/openbmc/wiki/Sensors)
