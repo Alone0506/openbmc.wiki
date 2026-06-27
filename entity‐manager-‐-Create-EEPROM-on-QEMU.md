@@ -1,5 +1,3 @@
-# 用 QEMU 建立 SMBus / AT24 EEPROM，並讓 OpenBMC FruDevice 解析 FRU
-
 這次的目標是在 QEMU 的 `ast2600-evb` machine 上，於 I2C bus 6 模擬兩顆 EEPROM
 
 - `0x50`: QEMU `smbus-eeprom`
