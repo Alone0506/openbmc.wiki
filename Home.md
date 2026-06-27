@@ -30,6 +30,7 @@ Welcome to the openbmc wiki!
 
 - entity-manager
   - [Add External Sersor](https://github.com/Alone0506/openbmc/wiki/entity%E2%80%90manager-%E2%80%90-Add-External-Sersor)
+  - [Create EEPROM on QEMU](https://github.com/Alone0506/openbmc/wiki/entity%E2%80%90manager-%E2%80%90-Create-EEPROM-on-QEMU)
 
 - phosphor-dbus-interfaces
   - [Analyze the relationship between phosphor‐dbus‐interface and D‐Bus](https://github.com/Alone0506/openbmc/wiki/Analyze-the-relationship-between-phosphor%E2%80%90dbus%E2%80%90interface-and-D%E2%80%90Bus)
