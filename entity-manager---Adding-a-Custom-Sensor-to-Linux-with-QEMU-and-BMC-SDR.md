@@ -158,6 +158,8 @@ object_property_set_int(OBJECT(dev), "temperature", 42500, &error_abort);
 c8763_set_temperature()
 ```
 
+<img width="1024" height="1536" alt="c8763 diagram" src="https://github.com/user-attachments/assets/13495267-e92f-4328-b7b3-13c2f677f202" />
+
 ## 3. BMC (OS 上層)
 
 ### 3.1 linux_aspeed
