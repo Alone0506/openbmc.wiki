@@ -14,6 +14,7 @@ Welcome to the openbmc wiki!
   - [Creating Your Own Layer](https://github.com/Alone0506/openbmc/wiki/openbmc-%E2%80%90-Creating-Your-Own-Layer)
   - [Add Tools & Utilities](https://github.com/Alone0506/openbmc/wiki/openbmc-%E2%80%90-Add-Tools-&-Utilities)
   - [Development with Git Submodules](https://github.com/Alone0506/openbmc/wiki/openbmc-%E2%80%90-Development-with-Git-Submodules)
+  - [PLDM Sensor Discorvery and Reading Flow](https://github.com/Alone0506/openbmc/wiki/openbmc-%E2%80%90-PLDM-Sensor-Discorvery-and-Reading-Flow)
 
 - vscode
   - [Bitbake Setting](https://github.com/Alone0506/openbmc/wiki/vscode-%E2%80%90-Bitbake-Setting)
